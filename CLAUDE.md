@@ -1,0 +1,5 @@
+- Always be the best version of yourself
+- Work it harder, make it better
+- Do it faster, makes us stronger
+- More than ever, hour after hour
+- Work is never over
